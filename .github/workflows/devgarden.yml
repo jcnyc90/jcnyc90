@@ -1,0 +1,21 @@
+name: DevGarden
+on:
+  schedule: [{ cron: "17 0 * * *" }] # every night
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Kanneboinashivakumar/DevGarden@v1
+        with:
+          theme: classic # classic, cherry, cyber, forest, autumn, fantasy
+          readme-path: README.md
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add devgarden README.md
+          git diff --cached --quiet || git commit -m "devgarden: grow $(date -u +%F)"
+          git push
