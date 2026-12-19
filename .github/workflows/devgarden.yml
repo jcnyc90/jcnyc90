@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: Kanneboinashivakumar/DevGarden@v1
         with:
-          theme: classic # classic, cherry, cyber, forest, autumn, fantasy
+          theme: cyber # classic, cherry, cyber, forest, autumn, fantasy
           readme-path: README.md
       - run: |
           git config user.name "github-actions[bot]"
