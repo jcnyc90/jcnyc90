@@ -18,5 +18,5 @@ Here are some ideas to get you started:
 <!-- devgarden:start -->
 <img src="devgarden/garden-cyber.gif" width="100%" alt="jcnyc90's DevGarden: Stage 2 Sprout" />
 
-<sub>🌱 Stage 2 · Sprout · Lv 21 · ✨ fresh blooms today · 6-day best streak · 3 repos</sub>
+<sub>🌱 Stage 2 · Sprout · Lv 22 · ✨ fresh blooms today · 8-day best streak · 4 repos</sub>
 <!-- devgarden:end -->
